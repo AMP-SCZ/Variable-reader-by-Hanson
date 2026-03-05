@@ -1,0 +1,4 @@
+paramiko
+psycopg2-binary
+pandas
+keyring
